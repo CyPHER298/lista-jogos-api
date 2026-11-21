@@ -34,7 +34,6 @@
       <Folder Include="Infrastructure\Domain\" />
       <Folder Include="Infrastructure\HealthChecks\" />
       <Folder Include="Infrastructure\Persistence\Enums\" />
-      <Folder Include="Infrastructure\Persistence\Mappings\" />
       <Folder Include="Infrastructure\Persistence\Repository\" />
       <Folder Include="MIddleware\" />
       <Folder Include="Migrations\" />

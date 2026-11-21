@@ -5,7 +5,7 @@ namespace ListaJogosDeals.Infrastructure.Persistence.Models;
 public class Price
 {
     [Key] public long price_id { get; set; }
-    public Game game { get; set; }
+    private Game game { get; set; }
     [Required] public string game_id { get; set; }
     public string store_name { get; set; }
     [Required] public decimal current_retail { get; set; }

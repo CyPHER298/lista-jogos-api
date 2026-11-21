@@ -10,7 +10,7 @@ public class Game
     public string description { get; set; }
     [Required] public string game_type { get; set; }
     public string game_header_img { get; set; }
-    public string genre { get; set; }
+    [Required] public string genre { get; set; }
     public string release_date { get; set; }
     public DateTime update_at { get; set; }
 }
