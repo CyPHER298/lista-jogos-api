@@ -12,5 +12,5 @@ public class Game
     public string game_header_img { get; set; }
     [Required] public string genre { get; set; }
     public string release_date { get; set; }
-    public DateTime update_at { get; set; }
+    public DateTime updated_at { get; set; }
 }

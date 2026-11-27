@@ -39,8 +39,8 @@ public class GameMapping : IEntityTypeConfiguration<Game>
         builder.Property(g => g.release_date)
             .HasColumnName("RELEASE_DATE");
 
-        builder.Property(g => g.update_at)
-            .HasColumnName("UPDATE_AT");
+        builder.Property(g => g.updated_at)
+            .HasColumnName("UPDATED_AT");
 
     }
 }
