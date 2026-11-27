@@ -769,4 +769,8 @@ fabric.properties
 
 .env
 .env.*
-!.env.example# End of https://mrkandreev.name/snippets/gitignore-generator/#Csharp,ASPNETCore,JetBrains
+bin/
+obj/
+out/
+!.env.example
+# End of https://mrkandreev.name/snippets/gitignore-generator/#Csharp,ASPNETCore,JetBrains

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "0ugQpb2HSH4=",
+  "dgSpecHash": "92R/7lilhF4=",
   "success": true,
   "projectFilePath": "C:\\Users\\Henrique\\Desktop\\Lista-Jogos-Deals\\ListaJogosDeals\\ListaJogos\\ListaJogos.csproj",
   "expectedPackageFiles": [
@@ -25,22 +25,8 @@
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\9.0.23\\microsoft.entityframeworkcore.relational.9.0.23.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.entityframeworkcore.tools\\9.0.23\\microsoft.entityframeworkcore.tools.9.0.23.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.apidescription.server\\9.0.0\\microsoft.extensions.apidescription.server.9.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.23\\microsoft.extensions.caching.abstractions.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.caching.memory\\9.0.23\\microsoft.extensions.caching.memory.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.configuration\\9.0.23\\microsoft.extensions.configuration.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.23\\microsoft.extensions.configuration.abstractions.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.configuration.binder\\9.0.23\\microsoft.extensions.configuration.binder.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.23\\microsoft.extensions.dependencyinjection.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.23\\microsoft.extensions.dependencyinjection.abstractions.9.0.23.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.dependencymodel\\9.0.23\\microsoft.extensions.dependencymodel.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.diagnostics\\9.0.23\\microsoft.extensions.diagnostics.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\9.0.23\\microsoft.extensions.diagnostics.abstractions.9.0.23.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.http\\9.0.23\\microsoft.extensions.http.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.logging\\9.0.23\\microsoft.extensions.logging.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.23\\microsoft.extensions.logging.abstractions.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.options\\9.0.23\\microsoft.extensions.options.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.options.configurationextensions\\9.0.23\\microsoft.extensions.options.configurationextensions.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.23\\microsoft.extensions.primitives.9.0.23.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.19.2\\microsoft.identitymodel.abstractions.8.19.2.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.19.2\\microsoft.identitymodel.jsonwebtokens.8.19.2.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\microsoft.identitymodel.logging\\8.19.2\\microsoft.identitymodel.logging.8.19.2.nupkg.sha512",
@@ -57,19 +43,26 @@
     "C:\\Users\\Henrique\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\9.0.6\\swashbuckle.aspnetcore.swaggergen.9.0.6.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.6\\swashbuckle.aspnetcore.swaggerui.9.0.6.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.codedom\\6.0.0\\system.codedom.6.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.collections.immutable\\7.0.0\\system.collections.immutable.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition\\7.0.0\\system.composition.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition.attributedmodel\\7.0.0\\system.composition.attributedmodel.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition.convention\\7.0.0\\system.composition.convention.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition.hosting\\7.0.0\\system.composition.hosting.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition.runtime\\7.0.0\\system.composition.runtime.7.0.0.nupkg.sha512",
     "C:\\Users\\Henrique\\.nuget\\packages\\system.composition.typedparts\\7.0.0\\system.composition.typedparts.7.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.io.pipelines\\7.0.0\\system.io.pipelines.7.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.reflection.metadata\\7.0.0\\system.reflection.metadata.7.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.text.json\\9.0.23\\system.text.json.9.0.23.nupkg.sha512",
-    "C:\\Users\\Henrique\\.nuget\\packages\\system.threading.channels\\7.0.0\\system.threading.channels.7.0.0.nupkg.sha512"
+    "C:\\Users\\Henrique\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Extensions.Http não será removido. Este pacote está disponível automaticamente e não precisa ser referenciado explicitamente. Remova o item PackageReference.",
+      "projectPath": "C:\\Users\\Henrique\\Desktop\\Lista-Jogos-Deals\\ListaJogosDeals\\ListaJogos\\ListaJogos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Henrique\\Desktop\\Lista-Jogos-Deals\\ListaJogosDeals\\ListaJogos\\ListaJogos.csproj",
+      "libraryId": "Microsoft.Extensions.Http",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
 }
