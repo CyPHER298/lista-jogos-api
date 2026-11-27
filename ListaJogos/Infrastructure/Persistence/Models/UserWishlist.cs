@@ -4,10 +4,10 @@ namespace ListaJogosDeals.Infrastructure.Persistence.Models;
 
 public class UserWishlist
 {
-    [Key] public Guid user_wishlist_id { get; set; } = Guid.NewGuid();
-    private User user { get; set; }
-    private List<Game> games { get; set; }
-    [Required] public Guid user_id { get; set; }
-    [Required] public List<Guid> game_id { get; set; }
-    public DateTime added_at { get; set; } = DateTime.MinValue;
+    [Key] public Guid UserWishlistId { get; set; } = Guid.NewGuid();
+    private User User { get; set; }
+    private List<Game> Games { get; set; }
+    [Required] public Guid UserId { get; set; }
+    [Required] public List<Guid> GameId { get; set; }
+    public DateTime AddedAt { get; set; } = DateTime.MinValue;
 }

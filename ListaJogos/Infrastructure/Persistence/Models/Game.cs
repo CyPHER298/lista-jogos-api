@@ -4,13 +4,13 @@ namespace ListaJogosDeals.Infrastructure.Persistence.Models;
 
 public class Game
 {
-    [Key] public Guid game_id { get; set; } = Guid.NewGuid();
-    [Required] public long app_id { get; set; }
-    [Required] public string game_title { get; set; }
-    public string description { get; set; }
-    [Required] public string game_type { get; set; }
-    public string game_header_img { get; set; }
-    [Required] public string genre { get; set; }
-    public string release_date { get; set; }
-    public DateTime updated_at { get; set; }
+    [Key] public Guid GameId { get; set; } = Guid.NewGuid();
+    [Required] public long AppId { get; set; }
+    [Required] public string GameTitle { get; set; }
+    public string Description { get; set; }
+    [Required] public string GameType { get; set; }
+    public string GameHeaderImg { get; set; }
+    [Required] public string Genre { get; set; }
+    public string ReleaseDate { get; set; }
+    public DateTime UpdatedAt { get; set; }
 }

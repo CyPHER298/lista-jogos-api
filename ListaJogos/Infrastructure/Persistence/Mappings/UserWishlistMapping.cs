@@ -10,20 +10,20 @@ public class UserWishlistMapping : IEntityTypeConfiguration<UserWishlist>
     {
         builder.ToTable("USER_WISHLIST");
         
-        builder.HasKey(uw => uw.user_wishlist_id);
-        builder.Property(uw => uw.user_wishlist_id)
+        builder.HasKey(uw => uw.UserWishlistId);
+        builder.Property(uw => uw.UserWishlistId)
             .HasColumnName("USER_WHISHLIST_ID")
             .ValueGeneratedOnAdd();
 
-        builder.Property(uw => uw.user_id)
+        builder.Property(uw => uw.UserId)
             .HasColumnName("USER_ID")
             .IsRequired();
         
-        builder.Property(uw => uw.game_id)
+        builder.Property(uw => uw.GameId)
             .HasColumnName("GAME_ID")
             .IsRequired();
 
-        builder.Property(uw => uw.added_at)
+        builder.Property(uw => uw.AddedAt)
             .HasColumnName("ADD_AT");
     }
 }

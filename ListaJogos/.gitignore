@@ -767,5 +767,6 @@ fabric.properties
 # https://plugins.jetbrains.com/plugin/12206-codestream
 .idea/codestream.xml
 
-*.env
-# End of https://mrkandreev.name/snippets/gitignore-generator/#Csharp,ASPNETCore,JetBrains
+.env
+.env.*
+!.env.example# End of https://mrkandreev.name/snippets/gitignore-generator/#Csharp,ASPNETCore,JetBrains

@@ -10,31 +10,31 @@ public class UserMapping : IEntityTypeConfiguration<User>
     {
         builder.ToTable("USER");
         
-        builder.HasKey(u => u.user_id);
+        builder.HasKey(u => u.UserId);
         
-        builder.Property(u => u.user_id)
+        builder.Property(u => u.UserId)
             .HasColumnName("USER_ID")
             .ValueGeneratedOnAdd();
         
-        builder.Property(u => u.username)
+        builder.Property(u => u.Username)
             .HasColumnName("USERNAME")
             .IsRequired()
             .HasMaxLength(100);
 
-        builder.Property(u => u.steam_id)
+        builder.Property(u => u.SteamId)
             .HasColumnName("STEAM_ID")
             .IsRequired();
 
-        builder.Property(u => u.avatar_url)
+        builder.Property(u => u.AvatarUrl)
             .HasColumnName("AVATAR_URL");
         
-        builder.Property(u => u.profile_url)
+        builder.Property(u => u.ProfileUrl)
             .HasColumnName("PROFILE_URL");
         
-        builder.Property(u => u.created_at)
+        builder.Property(u => u.CreatedAt)
             .HasColumnName("CREATED_AT");
         
-        builder.Property(u => u.updated_at)
+        builder.Property(u => u.UpdatedAt)
             .HasColumnName("UPDATED_AT");
     }
     

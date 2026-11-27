@@ -4,14 +4,14 @@ namespace ListaJogosDeals.Infrastructure.Persistence.Models;
 
 public class Price
 {
-    [Key] public long price_id { get; set; }
-    private Game game { get; set; }
-    [Required] public string game_id { get; set; }
-    public string store_name { get; set; }
-    [Required] public decimal current_retail { get; set; }
-    [Required] public decimal current_keyshops { get; set; }
-    public decimal historical_retail { get; set; }
-    public decimal historical_keyshops { get; set; }
-    public int cut_percentage { get; set; }
-    public DateTime updated_at { get; set; } = DateTime.MinValue;
+    [Key] public long PriceId { get; set; }
+    private Game Game { get; set; }
+    [Required] public string GameId { get; set; }
+    [Required] public string StoreName { get; set; }
+    [Required] public decimal CurrentRetail { get; set; }
+    [Required] public decimal CurrentKeyshops { get; set; }
+    public decimal HistoricalRetail { get; set; }
+    public decimal HistoricalKeyshops { get; set; }
+    public int CutPercentage { get; set; }
+    public DateTime UpdatedAt { get; set; } = DateTime.MinValue;
 }
